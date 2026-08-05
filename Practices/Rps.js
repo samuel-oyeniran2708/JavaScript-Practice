@@ -1,0 +1,13 @@
+let cartQuantity = 0;
+const name = 'Samuel';
+console.log(`My name is ${name}`);
+let coffee = 5; 
+let bagel = 3; 
+let soup = 9; 
+let result = Math.round(coffee + (bagel * 2) + soup);
+let cost;
+cost = result;
+console.log(cost);
+console.log(`cost of food: $${cost}`);
+let tax = Math.round(cost * 0.1);
+console.log(`Tax(10%): $${tax}`);
