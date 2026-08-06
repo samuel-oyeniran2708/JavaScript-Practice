@@ -1,41 +1,47 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Calculator</title>
-</head>
-<body>
-    <p>
-    <button onclick="
-         console.log('1');
-        ">
-        1
-    </button>
-    <button onclick="
-     console.log('2');
-    ">
-        2
-    </button>
-    <button>
-        3
-    </button>
-    <button onclick="
-     console.log('+');
-    ">
-        +
-    </button>
-    <button onclick="
-     eval(calculation);
+  </head>
+  <body>
+    <div class="outer-container">
+      <div class="inner-container">
+        <textarea name="screen" id="screen" readonly></textarea>
+        <p>
+          <button onclick="console.log('1')">1</button>
+          <button onclick="console.log('2')">2</button>
+          <button>3</button>
+          <button onclick="console.log('+')">+</button>
+          <button onclick="eval(calculation)">=</button>
+        </p>
 
-    ">
-        =
-    </button>
-    </p>
-    
-
-    <script src="calculator.js">
-
-    </script>
-</body>
+        <script src="calculator.js"></script>
+      </div>
+    </div>
+  </body>
+  <style>
+    html,
+    body {
+      height: 100%;
+      margin: 0px;
+    }
+    .outer-container {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: darkblue;
+      height: 100%;
+      width: 100%;
+    }
+    .inner-container {
+      min-width: 25%;
+      min-height: 50%;
+      background-color: brown;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+  </style>
 </html>
